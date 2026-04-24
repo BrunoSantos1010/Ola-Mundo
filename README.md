@@ -1,2 +1,2 @@
-# Ola Mundo
-Curso de GIt e GitHub - Curso em Vídeo
+# Olá, Mundo!
+Primeiro repositório do Curso de Git e GitHub - Curso em Vídeo
